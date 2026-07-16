@@ -18,8 +18,8 @@ Fitur-Fitur :
 
 Panduan Menjalankan Project
 1. Setup Database (MySQL)
-- Buat database baru bernama `db_penjualan` di MySQL lokal Anda (XAMPP / phpMyAdmin).
-- Import file `db_penjualan.sql` yang berada di folder utama repositori ini ke dalam database tersebut.
+- Buat database baru bernama `db_zenith` di MySQL lokal Anda (XAMPP / phpMyAdmin).
+- Import file `db_zenith.sql` yang berada di folder utama repositori ini ke dalam database tersebut.
 2. Menjalankan Backend (Node.js)
 - Masuk ke direktori backend: `cd backend`
 - Instalasi dependensi modul: `npm install`
